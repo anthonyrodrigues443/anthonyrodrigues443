@@ -54,7 +54,7 @@ Measured each standard RAG lever on BEIR corpora with a harness validated agains
 </td>
 <td width="50%" valign="top">
 
-### [iterate](https://github.com/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent)
+### [iterate AI](https://github.com/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent/ci.yml?branch=main&style=flat-square&label=CI&labelColor=24292f)](https://github.com/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/iterate-ai?style=flat-square&label=pypi&labelColor=24292f&color=0969da)](https://pypi.org/project/iterate-ai/)
