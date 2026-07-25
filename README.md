@@ -81,22 +81,30 @@ All repositories: [github.com/anthonyrodrigues443](https://github.com/anthonyrod
 
 ## Stack
 
-**Modeling**
+**Languages**
 
-<a href="https://skillicons.dev"><img height="40" alt="Python, PyTorch, scikit-learn" src="https://skillicons.dev/icons?i=py,pytorch,sklearn&theme=dark"></a>
+<a href="https://skillicons.dev"><img height="40" alt="Python, C++, JavaScript, TypeScript, HTML, CSS" src="https://skillicons.dev/icons?i=py,cpp,js,ts,html,css&theme=dark"></a>
+
+**AI / ML / Data**
+
+<a href="https://skillicons.dev"><img height="40" alt="PyTorch, TensorFlow, scikit-learn, OpenCV, Anaconda" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda&theme=dark"></a>
 <br>
+<img alt="Hugging Face" src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black">
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
+<img alt="sentence-transformers" src="https://img.shields.io/badge/sentence--transformers-4B8BBE?style=for-the-badge&logoColor=white">
+<img alt="FAISS" src="https://img.shields.io/badge/FAISS-0081CB?style=for-the-badge&logo=meta&logoColor=white">
 <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logoColor=white">
 <img alt="CatBoost" src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black">
 <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-9ACD32?style=for-the-badge&logoColor=white">
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
 
-**Retrieval**
+**Tools & Infra**
 
-<img alt="sentence-transformers" src="https://img.shields.io/badge/sentence--transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black">
-<img alt="FAISS" src="https://img.shields.io/badge/FAISS-0081CB?style=for-the-badge&logo=meta&logoColor=white">
-
-**Serving**
-
-<a href="https://skillicons.dev"><img height="40" alt="FastAPI, Docker, GitHub Actions" src="https://skillicons.dev/icons?i=fastapi,docker,githubactions&theme=dark"></a>
+<a href="https://skillicons.dev"><img height="40" alt="Docker, AWS, FastAPI, Flask, Git, MySQL, Redis, Linux, VS Code, GitHub, GitHub Actions" src="https://skillicons.dev/icons?i=docker,aws,fastapi,flask,git,mysql,redis,linux,vscode,github,githubactions&theme=dark"></a>
+<br>
+<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
 
 ## GitHub
 
