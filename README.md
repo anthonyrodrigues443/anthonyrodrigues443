@@ -83,7 +83,7 @@ All repositories: [github.com/anthonyrodrigues443](https://github.com/anthonyrod
 
 **Languages**
 
-<a href="https://skillicons.dev"><img height="40" alt="Python, C++, JavaScript, TypeScript, HTML, CSS" src="https://skillicons.dev/icons?i=py,cpp,js,ts,html,css&theme=dark"></a>
+<a href="https://skillicons.dev"><img height="40" alt="Python" src="https://skillicons.dev/icons?i=py&theme=dark"></a>
 
 **AI / ML / Data**
 
