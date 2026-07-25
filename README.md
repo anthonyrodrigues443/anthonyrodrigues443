@@ -56,3 +56,16 @@ All repositories: [github.com/anthonyrodrigues443](https://github.com/anthonyrod
 ## Stack
 
 Python · PyTorch · scikit-learn · XGBoost / CatBoost / LightGBM · sentence-transformers · FAISS · FastAPI · Docker · GitHub Actions
+
+## GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=anthonyrodrigues443&show_icons=true&include_all_commits=true&count_private=true&hide=issues,contribs&rank_icon=github&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&ring_color=58a6ff">
+    <img height="140" alt="Total stars, all-time commits and pull requests" src="https://github-readme-stats-sigma-five.vercel.app/api?username=anthonyrodrigues443&show_icons=true&include_all_commits=true&count_private=true&hide=issues,contribs&rank_icon=github&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=57606a&ring_color=0969da">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=anthonyrodrigues443&hide_border=true&background=00000000&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681">
+    <img height="140" alt="Contribution streak and total contributions since January 2023" src="https://streak-stats.demolab.com?user=anthonyrodrigues443&hide_border=true&background=00000000&stroke=d0d7de&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=57606a&sideLabels=57606a&dates=6e7681">
+  </picture>
+</p>
