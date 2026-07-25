@@ -1,8 +1,17 @@
-# Anthony Rodrigues
+<h1 align="center">Anthony Rodrigues</h1>
 
-AI engineer at [Keeper](https://github.com/Keeper-Dating). I build agent-eval systems: failure prediction, hallucination detection, RAG benchmarking.
+<p align="center">
+  AI engineer at <a href="https://github.com/Keeper-Dating">Keeper</a>. I build agent-eval systems:
+  <br>
+  failure prediction, hallucination detection, RAG benchmarking.
+</p>
 
-[Resume](https://drive.google.com/file/d/1ZRjLjk-h8DamBCQ9mfD9ETSNH19p6ARv/view) · [LinkedIn](https://linkedin.com/in/anthonyrodrigues443) · [Portfolio](https://anthonyrodrigues443.github.io/portfolio/) · [anthonyrodrigues443@gmail.com](mailto:anthonyrodrigues443@gmail.com)
+<p align="center">
+  <a href="https://drive.google.com/file/d/1ZRjLjk-h8DamBCQ9mfD9ETSNH19p6ARv/view"><img alt="Resume" src="https://img.shields.io/badge/Resume-0969da?style=flat-square&logo=googledrive&logoColor=white"></a>
+  <a href="https://linkedin.com/in/anthonyrodrigues443"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969da?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://anthonyrodrigues443.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=githubpages&logoColor=white"></a>
+  <a href="mailto:anthonyrodrigues443@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-24292f?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
 
 ## Flagship work
 
@@ -12,14 +21,22 @@ AI engineer at [Keeper](https://github.com/Keeper-Dating). I build agent-eval sy
 
 ### [AI-Agent-Failure-Predictor](https://github.com/anthonyrodrigues443/AI-Agent-Failure-Predictor)
 
+[![CI](https://img.shields.io/github/actions/workflow/status/anthonyrodrigues443/AI-Agent-Failure-Predictor/ci.yml?branch=main&style=flat-square&label=CI&labelColor=24292f)](https://github.com/anthonyrodrigues443/AI-Agent-Failure-Predictor/actions/workflows/ci.yml)
+
 Every agent-observability dashboard alerts on context usage. I built a causal simulator of 20k agent runs to test that rule: **the context>80% alert misses 84% of agent failures**. The shipped model, a 1 MB calibrated CatBoost, out-ranks zero-shot Claude Opus on the same runs (**AUPRC 0.833 vs 0.738**) at roughly 32 µs per prediction.
+
+<sub>CatBoost · 20k simulated runs · 47 tests</sub>
 
 </td>
 <td width="50%" valign="top">
 
 ### [AI-Agent-Conversation-Quality-Scorer](https://github.com/anthonyrodrigues443/AI-Agent-Conversation-Quality-Scorer)
 
-Hallucination detection on HaluEval-QA. **A 13-feature CPU tree beats zero-shot Claude Opus 4.8, Claude Haiku 4.5 and Codex GPT-5.5** at catching ungrounded answers (**0.9808 length-matched macro-F1**, about $0.0001 per 1k messages). The twist: ablation shows it is a 1-feature model in disguise, and the one slice it cannot catch is exactly where frontier models win. The pipeline is ported from the research notebooks into src/ and reproduces the recorded numbers exactly.
+[![CI](https://img.shields.io/github/actions/workflow/status/anthonyrodrigues443/AI-Agent-Conversation-Quality-Scorer/ci.yml?branch=main&style=flat-square&label=CI&labelColor=24292f)](https://github.com/anthonyrodrigues443/AI-Agent-Conversation-Quality-Scorer/actions/workflows/ci.yml)
+
+Hallucination detection on HaluEval-QA. **A 13-feature CPU tree beats zero-shot Claude Opus 4.8, Claude Haiku 4.5 and Codex GPT-5.5** at catching ungrounded answers (**0.9808 length-matched macro-F1**, about $0.0001 per 1k messages). The twist: ablation shows it is a 1-feature model in disguise, and the one slice it cannot catch is exactly where frontier models win.
+
+<sub>HaluEval-QA · 13 features · ported to src/, reproduces the recorded numbers · 48 tests</sub>
 
 </td>
 </tr>
@@ -28,20 +45,29 @@ Hallucination detection on HaluEval-QA. **A 13-feature CPU tree beats zero-shot 
 
 ### [RAG-Pipeline-Optimizer](https://github.com/anthonyrodrigues443/RAG-Pipeline-Optimizer)
 
+[![CI](https://img.shields.io/github/actions/workflow/status/anthonyrodrigues443/RAG-Pipeline-Optimizer/ci.yml?branch=main&style=flat-square&label=CI&labelColor=24292f)](https://github.com/anthonyrodrigues443/RAG-Pipeline-Optimizer/actions/workflows/ci.yml)
+
 Measured each standard RAG lever on BEIR corpora with a harness validated against published BM25 numbers. **All four cross-encoder rerankers tested made retrieval worse** on a strong dense first stage. The final pipeline **ties the gold-context oracle on answer correctness (0.604)** with no reranker at all.
+
+<sub>BEIR · validated against published BM25 · 45 tests</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [iterate](https://github.com/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent) · `pip install iterate-ai`
+### [iterate](https://github.com/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent)
 
-An autonomous agent that proposes, runs, scores and remembers ML experiments, so shipped models and prompts don't rot. **v0.1.3 on PyPI** runs the full propose-run-score-remember loop on tabular ML, with sandboxed code-gen and prompt iteration next on the roadmap.
+[![CI](https://img.shields.io/github/actions/workflow/status/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent/ci.yml?branch=main&style=flat-square&label=CI&labelColor=24292f)](https://github.com/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/iterate-ai?style=flat-square&label=pypi&labelColor=24292f&color=0969da)](https://pypi.org/project/iterate-ai/)
+
+An autonomous agent that proposes, runs, scores and remembers ML experiments, so shipped models and prompts don't rot. Runs the full propose-run-score-remember loop on tabular ML, with sandboxed code-gen and prompt iteration next on the roadmap.
+
+<sub>`pip install iterate-ai` · 304 tests</sub>
 
 </td>
 </tr>
 </table>
 
-All four run pytest + ruff CI on every push: 47, 48, 45, and 304 tests, all green.
+Every repo runs pytest + ruff on each push. 444 tests total, all green.
 
 ## Earlier work
 
@@ -55,7 +81,11 @@ All repositories: [github.com/anthonyrodrigues443](https://github.com/anthonyrod
 
 ## Stack
 
-Python · PyTorch · scikit-learn · XGBoost / CatBoost / LightGBM · sentence-transformers · FAISS · FastAPI · Docker · GitHub Actions
+**Modeling** &nbsp; Python · PyTorch · scikit-learn · XGBoost / CatBoost / LightGBM
+<br>
+**Retrieval** &nbsp; sentence-transformers · FAISS
+<br>
+**Serving** &nbsp; FastAPI · Docker · GitHub Actions
 
 ## GitHub
 
