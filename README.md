@@ -58,6 +58,7 @@ Measured each standard RAG lever on BEIR corpora with a harness validated agains
 
 [![CI](https://img.shields.io/github/actions/workflow/status/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent/ci.yml?branch=main&style=flat-square&label=CI&labelColor=24292f)](https://github.com/anthonyrodrigues443/Autonomous-ML-And-LLM-Iteration-Agent/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/iterate-ai?style=flat-square&label=pypi&labelColor=24292f&color=0969da)](https://pypi.org/project/iterate-ai/)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/iterate-ai?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/iterate-ai)
 
 An autonomous agent that proposes, runs, scores and remembers ML experiments, so shipped models and prompts don't rot. Runs the full propose-run-score-remember loop on tabular ML, with sandboxed code-gen and prompt iteration next on the roadmap.
 
