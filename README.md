@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1CnuvI24nshxBWhTnqja6magfDju10BVu/view?usp=sharing"><img alt="Resume" src="https://img.shields.io/badge/Resume-0969da?style=flat-square&logo=googledrive&logoColor=white"></a>
+  <a href="https://anthonyrodrigues443.github.io/portfolio/assets/Anthony-Rodrigues-Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-0969da?style=flat-square"></a>
   <a href="https://linkedin.com/in/anthonyrodrigues443"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969da?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://anthonyrodrigues443.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=githubpages&logoColor=white"></a>
   <a href="mailto:anthonyrodrigues443@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-24292f?style=flat-square&logo=gmail&logoColor=white"></a>
